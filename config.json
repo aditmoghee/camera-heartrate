@@ -1,0 +1,8 @@
+{
+  "camera": 0,
+  "duration": null,
+  "min_clarity": 3.0,
+  "buffer_sec": 10.0,
+  "history_file": "logs/history.csv",
+  "snapshot_dir": "snapshots"
+}
